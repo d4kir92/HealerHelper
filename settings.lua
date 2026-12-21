@@ -118,6 +118,7 @@ function HealerHelper:InitSettings()
 
     heahel_settings:SuspendLayout()
     heahel_settings:AddSearch()
+    heahel_settings:AddDiscordFooter("https://discord.gg/3Zjmv9GXpg")
     AddCategory("GENERAL")
     AddCheckbox("MMBTN", HealerHelper:GetWoWBuild() ~= "RETAIL", function(value)
         if value then
